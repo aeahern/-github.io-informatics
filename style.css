@@ -1,0 +1,22 @@
+body {
+  background-color: #163A4D;
+  font-family: Times-New-Roman;
+  color: #FFFFFF;
+  a{
+    color:lightblue
+    
+  }
+  a {
+  margin-right: 20px;
+}
+}
+
+.my-work {
+  
+}
+
+.work-card {
+  a{
+    color:lightblue
+  }
+}
