@@ -1,0 +1,31 @@
+body {
+  background-color: #163A4D;
+  font-family: "Times New Roman", serif;
+  color: #FFFFFF;
+}
+
+a {
+  color: lightblue;
+  margin-right: 20px;
+}
+  a {
+  margin-right: 20px;
+}
+
+
+.my-work {
+  display: flex;
+  gap: 20px;
+}
+
+.work-card {
+  background-color: #24566B;
+  border: 2px solid lightblue;
+  padding: 20px;
+  margin: 10px;
+  border-radius: 8px;
+}
+
+img, iframe {
+  max-width: 100%;
+}
